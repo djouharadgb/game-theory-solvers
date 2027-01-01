@@ -67,4 +67,4 @@ TP 5 only needs player 1's payoffs, since player 2 gets the opposite:
 }
 ```
 
-To type a game in by hand in TP 2, 4 or 5, set `clavier = True` in the keyboard cell.
+To type a game in by hand in TP 2, 4 or 5, set `clavier = True ` in the keyboard cell.
