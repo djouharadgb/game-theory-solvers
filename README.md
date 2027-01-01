@@ -10,8 +10,8 @@ Lab work for the Game Theory course, Master 2 MIV, USTHB. The notebooks are writ
 |---|---|---|
 | TP 1 | Strict and weak dominance | `tp1/dominance_solver.ipynb` |
 | TP 2 | Pure Nash equilibria and Pareto optimality | `tp2/TP2_Nash.ipynb` |
-| TP 4 | Mixed Nash equilibria | `tp4/TP4_Nash_mixte.ipynb` |
-| TP 5 | Value of zero-sum games | `tp5/TP5_Somme_nulle.ipynb` |
+| TP 3 | Mixed Nash equilibria | `tp3/TP3_Nash_mixte.ipynb` |
+| TP 4 | Value of zero-sum games | `tp4/TP4_Somme_nulle.ipynb` |
 
 ### TP 1: Dominance
 - Iterated elimination of strictly or weakly dominated strategies, for N players
@@ -21,13 +21,13 @@ Lab work for the Game Theory course, Master 2 MIV, USTHB. The notebooks are writ
 - Best responses and pure Nash equilibria, for 2 players and for N players
 - Pareto check for each equilibrium
 
-### TP 4: Mixed Nash equilibria
+### TP 3: Mixed Nash equilibria
 - Expected payoffs and elimination of strategies dominated by a mix (linear programming)
 - 2 players: support enumeration and the indifference principle, checked against `nashpy`
 - N players: grid search, which only finds equilibria that lie on the grid
 - Extra notebook: the Lemke-Howson algorithm (`tp4/TP4_Devoir_Lemke_Howson.ipynb`)
 
-### TP 5: Zero-sum games
+### TP 4: Zero-sum games
 - Maxmin, minmax and saddle points
 - Mixed value and prudent strategies, with a numerical check of von Neumann's theorem
 
@@ -44,7 +44,7 @@ Open a notebook and choose **Run All**. Keep each `jeux/` folder next to its not
 
 ## Game format
 
-TP 2 and TP 4 read games like this:
+TP 2 and TP 3 read games like this:
 
 ```json
 {
@@ -57,7 +57,7 @@ TP 2 and TP 4 read games like this:
 }
 ```
 
-TP 5 only needs player 1's payoffs, since player 2 gets the opposite:
+TP 4 only needs player 1's payoffs, since player 2 gets the opposite:
 
 ```json
 {
@@ -67,4 +67,4 @@ TP 5 only needs player 1's payoffs, since player 2 gets the opposite:
 }
 ```
 
-To type a game in by hand in TP 2, 4 or 5, set `clavier = True ` in the keyboard cell.
+To type a game in by hand in TP 2, 3 or 4, set `clavier = True ` in the keyboard cell.
