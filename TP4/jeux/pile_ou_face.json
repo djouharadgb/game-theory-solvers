@@ -1,0 +1,9 @@
+{
+  "player1_strategies": 2,
+  "player2_strategies": 2,
+  "matrix": [
+    [1, -1],
+    [-1, 1]
+  ],
+  "names": [["Pile", "Face"], ["Pile", "Face"]]
+}

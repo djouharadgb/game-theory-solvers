@@ -1,0 +1,10 @@
+{
+  "player1_strategies": 3,
+  "player2_strategies": 3,
+  "matrix": [
+    [3, 5, 3],
+    [1, 2, 0],
+    [3, 4, 3]
+  ],
+  "names": [["H", "M", "B"], ["G", "C", "D"]]
+}
