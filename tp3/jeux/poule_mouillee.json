@@ -1,0 +1,9 @@
+{
+  "players": 2,
+  "strategies": [2, 2],
+  "names": [["Dévier", "Continuer"], ["Dévier", "Continuer"]],
+  "payoffs": {
+    "0,0": [0, 0], "0,1": [-1, 1],
+    "1,0": [1, -1], "1,1": [-10, -10]
+  }
+}

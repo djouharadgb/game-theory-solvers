@@ -1,0 +1,9 @@
+{
+  "players": 2,
+  "strategies": [2, 2],
+  "names": [["Se taire", "Avouer"], ["Se taire", "Avouer"]],
+  "payoffs": {
+    "0,0": [-1, -1], "0,1": [-10, 0],
+    "1,0": [0, -10], "1,1": [-5, -5]
+  }
+}
